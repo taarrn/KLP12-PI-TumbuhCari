@@ -1,0 +1,8 @@
+flask
+requests
+beautifulsoup4
+PySastrawi
+langdetect
+snowballstemmer
+pandas
+streamlit

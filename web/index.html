@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TumbuhCari</title>
+<meta name="description" content="Cari dan bandingkan artikel parenting dan tumbuh kembang anak.">
+<meta name="theme-color" content="#F4F6F9">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter></svg>
+
+<div class="sketch" aria-hidden="true">
+  <svg class="sk ladder" viewBox="0 0 130 560"><g filter="url(#pencil)">
+    <path class="s" d="M14 0C17 140 11 300 15 560"/>
+    <path class="s" style="--d:.5" d="M14 60h40M14 140h26M14 215h40M14 300h26M14 370h40M14 460h26"/>
+    <g class="lbl"><text x="60" y="66">5 th</text><text x="60" y="221">3 th</text><text x="60" y="376">1 th</text></g></g></svg>
+  <svg class="sk kite" viewBox="0 0 180 270"><g filter="url(#pencil)">
+    <path class="s" d="M90 8L150 78L90 150L30 78Z"/><path class="s" style="--d:.4" d="M90 8V150M30 78H150"/>
+    <path class="s" style="--d:.8" d="M90 150C68 180 122 205 94 240C84 255 100 258 112 262M80 178l-14-8l2 16zM104 200l14-6l-4 16zM92 228l-14-4l4 14z"/></g></svg>
+  <svg class="sk rings" viewBox="0 0 200 260"><g filter="url(#pencil)">
+    <path class="s" d="M20 232C60 252 140 252 180 232C150 216 50 216 20 232Z"/><path class="s" style="--d:.3" d="M100 226V40"/>
+    <ellipse class="s" style="--d:.6" cx="100" cy="200" rx="70" ry="16"/><ellipse class="s" style="--d:.8" cx="100" cy="165" rx="58" ry="14"/>
+    <ellipse class="s" style="--d:1" cx="100" cy="132" rx="46" ry="12"/><ellipse class="s" style="--d:1.2" cx="100" cy="102" rx="34" ry="10"/>
+    <ellipse class="s" style="--d:1.4" cx="100" cy="76" rx="22" ry="8"/><circle class="s" style="--d:1.6" cx="100" cy="30" r="13"/></g></svg>
+  <svg class="sk boat" viewBox="0 0 200 125"><g filter="url(#pencil)">
+    <path class="s" d="M10 72H190L160 106H40Z"/><path class="s" style="--d:.4" d="M100 72V10L152 72M96 72L58 72L96 24"/>
+    <path class="s" style="--d:.8" d="M0 118q10-8 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/></g></svg>
+</div>
+<script>document.querySelectorAll(".s").forEach(e=>e.setAttribute("pathLength",1))</script>
+
+<a class="skip-link" href="#main">Lewati ke konten utama</a>
+<header>
+  <a class="brand" href="#cari">TumbuhCari</a>
+  <nav aria-label="Navigasi utama"><a href="#cari">Pencarian</a><a href="#evaluasi">Evaluasi</a></nav>
+</header>
+
+<main id="main">
+  <section id="cari" class="view">
+    <div class="hero">
+      <h1>Cari artikel seputar tumbuh kembang anak.</h1>
+      <p id="lede" class="lede">Memuat korpus...</p>
+    </div>
+    <form id="f" role="search">
+      <label class="sr" for="q">Kata kunci pencarian</label>
+      <input id="q" name="q" type="search" autocomplete="off" maxlength="200" placeholder="cara mengatasi anak tantrum">
+      <button type="submit">Cari</button>
+    </form>
+    <p class="safety-note">Informasi di sini bersifat edukatif, bukan diagnosis atau pengganti konsultasi tenaga kesehatan. Untuk gejala berat atau darurat, segera hubungi layanan kesehatan. Tanggal yang ditampilkan adalah tanggal artikel dihimpun, bukan tanggal diterbitkan.</p>
+    <p class="aids">Coba <a href="?q=mpasi+6+bulan">mpasi 6 bulan</a>, <a href="?q=anak+tantrum">anak tantrum</a>, <a href="?q=jadwal+imunisasi+dasar">jadwal imunisasi dasar</a>.
+      <span class="kk" role="group" aria-label="Jumlah hasil per metode">Tampilkan <button type="button" data-k="5" aria-label="Tampilkan 5 hasil">5</button><button type="button" data-k="10" aria-label="Tampilkan 10 hasil">10</button><button type="button" data-k="20" aria-label="Tampilkan 20 hasil">20</button><button type="button" data-k="all" aria-label="Tampilkan semua hasil">Semua</button> hasil</span></p>
+    <p id="search-status" class="status" role="status" aria-live="polite"></p>
+    <div id="out" aria-busy="false"></div>
+  </section>
+
+  <section id="evaluasi" class="view" hidden>
+    <div class="hero"><h1>Seberapa baik masing-masing metode?</h1><p id="evnote" class="lede"></p></div>
+    <div id="ev"></div>
+  </section>
+</main>
+<script src="app.js?v=2"></script>
+</body>
+</html>
