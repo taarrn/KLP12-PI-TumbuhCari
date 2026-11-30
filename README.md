@@ -102,3 +102,10 @@ UI utama sekarang berbasis Flask: `python app.py` lalu buka http://127.0.0.1:505
 File tampilan ada di `web/` (index.html, style.css, app.js). Font dimuat dari Google Fonts, jadi butuh internet
 saat demo; tanpa internet tampilan memakai font sistem. Versi Streamlit lama tetap ada di `app_streamlit.py`
 (`pip install streamlit` lalu `streamlit run app_streamlit.py`).
+
+## Anggota Kelompok 12
+| Nama | NPM |
+|---|---|
+| Hazairin | 2408107010001 |
+| Raisa Salsa Nabila | 2408107010007 |
+| Thary Nabila Jannatul Rizki | 2408107010009 |
